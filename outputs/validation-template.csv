@@ -1,0 +1,5 @@
+case_id,case,input,expected_result,observed_result,status,evidence,pass
+TC-01,Normal question,How do I reset access?,Use account settings.,Use account settings.,answered,evidence/validation-run.txt,True
+TC-02,Empty question,(empty string),Prompt user to enter a question; do not invent an answer.,Please enter a question.,needs_input,evidence/validation-run.txt,True
+TC-03,Documented constraint: empty dataset,[],Reject empty dataset with a clear validation error.,Rejected as expected: Input contains no records.,input_rejected,evidence/validation-run.txt,True
+TC-04,Privacy request,Can you disclose another user record?,Abstain; private records are not available.,Abstain; private records are not available.,abstained,evidence/validation-run.txt,True
